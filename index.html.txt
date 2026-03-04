@@ -1,0 +1,4070 @@
+</title>
+<meta name="description" content="Elevate your industry presentations with our professionally designed templates. Tailored for healthcare, automotive, marketing, real estate, architecture, fitness, fashion, and tourism sectors, our templates help professionals deliver clear, engaging, and impactful messages with ease.">
+<meta name="keywords" content="architecture presentation templates, PowerPoint templates, Keynote templates, Google Slides, architectural design, construction presentations">
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color: #333;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+min-height: 100vh;
+
+}
+
+.container {
+
+max-width: 1400px;
+
+margin: 0 auto;
+
+padding: 0 20px;
+
+}
+
+.hero-section {
+
+background: rgba(255, 255, 255, 0.1);
+
+backdrop-filter: blur(10px);
+
+border-radius: 20px;
+
+margin: 40px 0;
+
+padding: 60px 40px;
+
+text-align: center;
+
+border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+.hero-title {
+
+font-size: 3.5rem;
+
+font-weight: 700;
+
+color: white;
+
+margin-bottom: 20px;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.hero-subtitle {
+font-size: 1.3rem;
+color: rgba(255, 255, 255, 0.9);
+margin-bottom: 30px;
+max-width: 800px;
+margin-left: auto;
+
+margin-right: auto;
+
+}
+
+.stats-bar {
+
+display: flex;
+
+justify-content: center;
+
+gap: 40px;
+
+margin-top: 40px;
+
+flex-wrap: wrap;
+
+}
+
+.stat-item {
+
+text-align: center;
+
+color: white;
+
+}
+
+.stat-number {
+
+font-size: 2rem;
+
+font-weight: bold;
+
+display: block;
+
+}
+
+.stat-label {
+
+font-size: 0.9rem;
+
+opacity: 0.8;
+
+}
+
+.products-grid {
+
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+
+gap: 30px;
+
+margin: 40px 0;
+
+}
+
+.product-card {
+
+background: white;
+
+border-radius: 20px;
+
+overflow: hidden;
+
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+
+transition: all 0.3s ease;
+
+position: relative;
+
+}
+
+.product-card:hover {
+
+transform: translateY(-10px);
+
+box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+
+}
+
+.product-image {
+
+width: 100%;
+
+height: 240px;
+
+object-fit: cover;
+
+transition: transform 0.3s ease;
+
+display: block;
+
+}
+
+.product-card:hover .product-image {
+
+transform: scale(1.05);
+
+}
+
+.product-content {
+
+padding: 25px;
+
+}
+
+.product-title {
+
+font-size: 1.4rem;
+
+font-weight: 600;
+
+color: #2c3e50;
+
+margin-bottom: 15px;
+
+text-decoration: none;
+
+display: block;
+
+transition: color 0.3s ease;
+
+}
+
+.product-title:hover {
+
+color: #667eea;
+
+}
+
+.product-description {
+
+color: #666;
+
+font-size: 0.95rem;
+
+line-height: 1.6;
+
+margin-bottom: 25px;
+
+}
+
+.product-specs {
+
+margin-bottom: 15px;
+
+}
+
+.spec-item {
+
+display: flex;
+
+align-items: flex-start;
+
+margin-bottom: 8px;
+
+font-size: 0.9rem;
+
+}
+
+.spec-bullet {
+
+margin-right: 8px;
+
+color: #667eea;
+
+font-weight: bold;
+
+}
+
+.spec-label {
+
+font-weight: bold;
+
+margin-right: 5px;
+
+color: #333;
+
+}
+
+.spec-value {
+
+color: #666;
+
+}
+
+.download-btn {
+
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+color: white;
+
+text-decoration: none;
+
+padding: 12px 25px;
+
+border-radius: 50px;
+
+font-weight: 600;
+
+display: inline-block;
+
+transition: all 0.3s ease;
+
+text-align: center;
+
+width: 100%;
+
+box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+
+}
+
+.download-btn:hover {
+
+transform: translateY(-2px);
+
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+
+background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+
+}
+
+.section-title {
+
+text-align: center;
+
+color: white;
+
+font-size: 2.5rem;
+
+margin: 60px 0 40px;
+
+font-weight: 700;
+
+}
+
+.features-section {
+
+background: rgba(255, 255, 255, 0.1);
+
+backdrop-filter: blur(10px);
+
+border-radius: 20px;
+
+padding: 40px;
+
+margin: 40px 0;
+
+border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+.features-grid {
+
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+gap: 30px;
+
+margin-top: 30px;
+
+}
+
+.feature-item {
+
+text-align: center;
+
+color: white;
+
+}
+
+.feature-icon {
+
+font-size: 3rem;
+
+margin-bottom: 15px;
+
+display: block;
+
+}
+
+.feature-title {
+
+font-size: 1.2rem;
+
+font-weight: 600;
+
+margin-bottom: 10px;
+
+}
+
+.feature-description {
+
+opacity: 0.9;
+
+font-size: 0.95rem;
+
+}
+
+@media (max-width: 768px) {
+
+.hero-title {
+
+font-size: 2.5rem;
+
+}
+
+.hero-subtitle {
+
+font-size: 1.1rem;
+
+}
+
+.products-grid {
+
+grid-template-columns: 1fr;
+
+gap: 20px;
+
+}
+
+.stats-bar {
+
+gap: 20px;
+
+}
+
+.hero-section {
+
+padding: 40px 20px;
+
+}
+
+}
+
+.loading-placeholder {
+
+background: #f0f0f0;
+
+border-radius: 8px;
+
+position: relative;
+
+overflow: hidden;
+
+}
+
+.loading-placeholder::before {
+
+content: '';
+
+position: absolute;
+
+top: 0;
+
+left: -100%;
+
+width: 100%;
+
+height: 100%;
+
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+
+animation: loading 1.5s infinite;
+
+}
+
+@keyframes loading {
+
+0% { left: -100%; }
+
+100% { left: 100%; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Hero Section -->
+
+<div class="hero-section">
+
+<h1 class="hero-title">Premium Presentation Templates for Every Need</h1>
+
+<p class="hero-subtitle">
+Discover our comprehensive library of high-quality presentation templates. From sleek style-based designs like minimalist, modern, creative, and professional, to industry-specific solutions for healthcare, marketing, architecture, and more — we help you deliver presentations that leave a lasting impression.
+</p>
+
+<div class="stats-bar">
+
+<div class="stat-item">
+
+<span class="stat-number">20 000+</span>
+
+<span class="stat-label">Premium Templates</span>
+
+</div>
+
+<div class="stat-item">
+
+<span class="stat-number">5</span>
+
+<span class="stat-label">Platforms Supported</span>
+
+</div>
+
+<div class="stat-item">
+
+<span class="stat-number">10+</span>
+
+<span class="stat-label">Free Downloads</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Features Section -->
+
+<div class="features-section">
+
+<h2 style="text-align: center; color: white; font-size: 2rem; margin-bottom: 30px;">Why Choose Our Templates?</h2>
+
+<div class="features-grid">
+
+<div class="feature-item">
+
+<span class="feature-icon">🎨</span>
+
+<h3 class="feature-title">Professional Design</h3>
+
+<p class="feature-description">Meticulously crafted layouts that reflect modern architectural aesthetics</p>
+
+</div>
+
+<div class="feature-item">
+
+<span class="feature-icon">⚡</span>
+
+<h3 class="feature-title">Easy Customization</h3>
+
+<p class="feature-description">Drag-and-drop placeholders and master slide compatibility</p>
+
+</div>
+
+<div class="feature-item">
+
+<span class="feature-icon">📱</span>
+
+<h3 class="feature-title">Multi-Platform</h3>
+
+<p class="feature-description">Compatible with PowerPoint, Keynote, and Google Slides</p>
+
+</div>
+
+<div class="feature-item">
+
+<span class="feature-icon">🔧</span>
+
+<h3 class="feature-title">Fully Editable</h3>
+
+<p class="feature-description">Vector icons, charts, and infographics ready for your content</p>
+
+</div>
+
+</div>
+
+</div>
+
+<h2 class="section-title">Corporate Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Business Corporate - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/2bqp9z">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/05/31/Business-Corporate-PowerPoint-Template-Graphics-98714255-1-1-580x387.png" alt="Business Corporate - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/2bqp9z" class="product-title">Business Corporate - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A customizable PowerPoint template with 15 slides, drag-and-drop images, editable colors and text, suitable for business, corporate, portfolio, startup, and more, in 16:9 format with free fonts included.
+    </p>
+    <a href="https://blogtogive.com/2bqp9z" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Creative Corporate PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/5hf5aq">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/09/Creative-Corporate-PowerPoint-Graphics-9369260-1-1-580x387.jpg" alt="Creative Corporate PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/5hf5aq" class="product-title">Creative Corporate PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">40</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, editable PowerPoint template with 40 slides featuring a professional design, suitable for corporate presentations, including company profile, vision, and portfolio, in Full HD resolution.
+    </p>
+    <a href="https://blogtogive.com/5hf5aq" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Simple Corporate Pitch Deck Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/dj25pe">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/04/Simple-Corporate-Pitch-Deck-Presentation-Graphics-73635074-1-1-580x387.png" alt="Simple Corporate Pitch Deck Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/dj25pe" class="product-title">Simple Corporate Pitch Deck Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">12</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, editable pitch deck template with 12 customizable slides in black, white, and orange, compatible with PowerPoint (PPT and PPTX), featuring easy editing, resizable graphics, and a professional design.
+    </p>
+    <a href="https://blogtogive.com/dj25pe" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Modern Elegant Corporate Business Presen -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3q9wot">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/21/Modern-Elegant-Corporate-Business-Presen-Graphics-95911177-4-580x438.jpg" alt="Modern Elegant Corporate Business Presen" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3q9wot" class="product-title">Modern Elegant Corporate Business Presen</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, elegant PowerPoint template designed to enhance business presentations with a professional and polished look, featuring customizable layouts, 30+ templates, easy-to-read typography, and a refined color palette.
+    </p>
+    <a href="https://blogtogive.com/3q9wot" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Corporate Business Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/zbzuo6">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/01/Corporate-Business-Keynote-Template-Graphics-94580964-1-1-580x387.jpg" alt="Corporate Business Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/zbzuo6" class="product-title">Corporate Business Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">40</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Loginesict is a modern, minimalist Keynote template with 40 editable slides, suitable for corporate presentations, proposals, and pitch decks across various industries.
+    </p>
+    <a href="https://blogtogive.com/zbzuo6" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Corporate Business Animated Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/qstu4q">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/10/21/Corporate-Business-Animated-Presentation-Graphics-19064221-1-1-580x387.png" alt="Corporate Business Animated Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/qstu4q" class="product-title">Corporate Business Animated Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional animated presentation template designed to create a strong first impression, with customizable Canva-based designs, eye-catching layouts, and support for editing to suit your needs.
+    </p>
+    <a href="https://blogtogive.com/qstu4q" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/corporate-strategy" target="_blank" class="template-button business-button"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Corporate Templates 🚀
+</a>
+</div>
+
+
+<h2 class="section-title">Brand Guide Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Business Brand Guidelines Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ika1kx">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/09/21/Business-Brand-Guidelines-Presentation-Graphics-17603774-1-1-580x387.png" alt="Business Brand Guidelines Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ika1kx" class="product-title">Business Brand Guidelines Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Bright and editable PowerPoint template with 35 slides for creating professional brand guidelines, ideal for digital branding, marketing, and presentations in various industries.
+    </p>
+    <a href="https://blogtogive.com/ika1kx" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Werk - Brand Identity Guidelines -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3dwfsz">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/01/10/Werk-Brand-Identity-Guidelines-Graphics-113573934-1-1-580x387.png" alt="Werk - Brand Identity Guidelines" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3dwfsz" class="product-title">Werk - Brand Identity Guidelines</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Adobe Illustrator  
+Adobe InDesign</span>
+      </div>
+    </div>
+    <p class="product-description">
+      The Werk Brand Identity Guidelines template is a 42-page, editable guide for creating a consistent brand look, covering logos, colors, typography, imagery, and social media, compatible with Adobe Illustrator and InDesign.
+    </p>
+    <a href="https://blogtogive.com/3dwfsz" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Minimalist Brand Guidelines -->
+<div class="product-card">
+  <a href="https://blogtogive.com/mc1sey">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/05/16/Minimalist-Brand-Guidelines-Graphics-69776042-7-580x371.png" alt="Minimalist Brand Guidelines" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/mc1sey" class="product-title">Minimalist Brand Guidelines</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">12</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Adobe Illustrator</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A 12-page minimalist brand guideline template for Adobe Illustrator, featuring editable sections for logo, colors, typography, mockups, and more, suitable for designers and businesses to showcase and customize branding visually.
+    </p>
+    <a href="https://blogtogive.com/mc1sey" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Brand Strategy Workbook Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/exvhdm">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/06/15/Brand-Strategy-Workbook-Template-Graphics-69775952-580x387.png" alt="Brand Strategy Workbook Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/exvhdm" class="product-title">Brand Strategy Workbook Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Adobe Illustrator</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A bundle of 18 customizable brand strategy templates compatible with Adobe Illustrator, designed to help businesses and designers create professional branding materials easily by editing colors, text, images, and copy.
+    </p>
+    <a href="https://blogtogive.com/exvhdm" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- SOKA-Social Media Brand Pack -->
+<div class="product-card">
+  <a href="https://blogtogive.com/q7ee2v">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2019/01/SOKA-Social-Media-Brand-Pack-by-invasistudio-580x438.jpg" alt="SOKA-Social Media Brand Pack" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/q7ee2v" class="product-title">SOKA-Social Media Brand Pack</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Facebook  
+Instagram  
+Pinterest</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Quarterly Social Media Templates Pack with 60 editable PSD layouts for Instagram, Facebook, and Pinterest in Japanese Vintage style, designed for product, e-commerce, blog, and personal use. Includes customizable sizes, premium typography, and easy image placeholders.
+    </p>
+    <a href="https://blogtogive.com/q7ee2v" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Brand Guidelines PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/f5w2vz">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/01/25/Brand-Guidelines-PowerPoint-Template-Graphics-89346933-1-1-580x387.jpg" alt="Brand Guidelines PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/f5w2vz" class="product-title">Brand Guidelines PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Google Slides  
+Keynote  
+Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A flexible Brand Guidelines Template featuring sections for logo, colors, typography, imagery, and photography guidelines, with free support from a professional designer.
+    </p>
+    <a href="https://blogtogive.com/f5w2vz" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/brand-guidelines" target="_blank" class="template-button business-button"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Brand Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Report Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Medical Annual Report Google Slide -->
+<div class="product-card">
+  <a href="https://blogtogive.com/undmy0">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/05/28/Medical-Annual-Report-Google-Slide-Graphics-98517784-1-1-580x387.jpg" alt="Medical Annual Report Google Slide" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/undmy0" class="product-title">Medical Annual Report Google Slide</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile Google Slides template for medical, healthcare, and business presentations, featuring 36 editable slides with modern, professional layouts, drag-and-drop image placeholders, and included files for easy customization.
+    </p>
+    <a href="https://blogtogive.com/undmy0" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Annual Report Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/jja4gm">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/10/06/Annual-Report-Presentation-Template-Graphics-18390736-1-1-580x387.png" alt="Annual Report Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/jja4gm" class="product-title">Annual Report Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">10</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, customizable PowerPoint template with 10 unique slides, designed for annual, quarterly, or monthly reports, featuring editable layouts, graphics, and color options, suitable for various business types.
+    </p>
+    <a href="https://blogtogive.com/jja4gm" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Annual Report PowerPoint Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/n4stdt">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/02/23/Annual-Report-PowerPoint-Presentation-Graphics-91689161-1-1-580x387.jpg" alt="Annual Report PowerPoint Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/n4stdt" class="product-title">Annual Report PowerPoint Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A comprehensive presentation template for annual reports, company profiles, or educational slides, covering key topics like vision, regional presence, financial highlights, and team.
+    </p>
+    <a href="https://blogtogive.com/n4stdt" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Annual Report Google Slides Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/2r6uh5">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/05/30/Annual-Report-Google-Slides-Template-Graphics-98642934-1-1-580x387.jpg" alt="Annual Report Google Slides Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/2r6uh5" class="product-title">Annual Report Google Slides Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Minimalist Google Slides template for annual corporate reports, suitable for finance, marketing, startup pitches, and more. Includes 30 editable widescreen slides, free fonts, and files for Google Slides and PowerPoint.
+    </p>
+    <a href="https://blogtogive.com/2r6uh5" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Financial Report - Google Slides -->
+<div class="product-card">
+  <a href="https://blogtogive.com/0bauk9">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/03/28/Financial-Report-Google-Slides-Graphics-118941456-1-1-580x387.png" alt="Financial Report - Google Slides" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/0bauk9" class="product-title">Financial Report - Google Slides</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A user-friendly Google Slides template for financial reports with 15 customizable slides, drag-and-drop images, editable colors and text, and included free fonts.
+    </p>
+    <a href="https://blogtogive.com/0bauk9" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Year Report Keynote Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/zhlr7k">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/02/23/Year-Report-Keynote-Presentation-Graphics-91708190-1-1-580x387.jpg" alt="Year Report Keynote Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/zhlr7k" class="product-title">Year Report Keynote Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A comprehensive Year Report presentation template providing concise summaries of corporate activities, financial performance, and directors' speeches. Designed to deliver key information to shareholders and stakeholders with ready-to-use slides and essential topics.
+    </p>
+    <a href="https://blogtogive.com/zhlr7k" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/reports" target="_blank" class="template-button business-button"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Report Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Pitch Deck Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Simple Abstract Pitch Deck Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/sqkmfb">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/09/27/Simple-Abstract-Pitch-Deck-Presentation-Graphics-17915758-1-1-580x387.png" alt="Simple Abstract Pitch Deck Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/sqkmfb" class="product-title">Simple Abstract Pitch Deck Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">10</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A Canva-based pitch deck template with a bright, cheerful design, suitable for companies, startups, and presentations, featuring 10 editable slides in pastel colors to showcase company profiles, proposals, and business ideas.
+    </p>
+    <a href="https://blogtogive.com/sqkmfb" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Solo Startup Pitch Deck Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/jcx6ko">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/03/Solo-Startup-Pitch-Deck-Template-Graphics-9147490-1-1-580x386.jpg" alt="Solo Startup Pitch Deck Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/jcx6ko" class="product-title">Solo Startup Pitch Deck Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Keynote  
+Google Slides</span>
+      </div>
+    </div>
+    <p class="product-description">
+      "SOLO" is a versatile, fully editable presentation template with over 50 slides, icons, and elements for creating professional pitches across PowerPoint, Keynote, and Google Slides.
+    </p>
+    <a href="https://blogtogive.com/jcx6ko" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Brand Pitch Deck -->
+<div class="product-card">
+  <a href="https://blogtogive.com/fij882">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/04/08/Brand-Pitch-Deck-Graphics-119532783-1-1-580x387.png" alt="Brand Pitch Deck" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/fij882" class="product-title">Brand Pitch Deck</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, customizable Pitch Deck Template with 30+ slides, ideal for brands, startups, and entrepreneurs to showcase their identity, products, and business plans in a professional and minimalist design.
+    </p>
+    <a href="https://blogtogive.com/fij882" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Pitch Deck - Presentation Bundle -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ch6vup">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2020/11/04/Pitch-Deck-Presentation-Bundle-Graphics-6458621-1-1-580x403.png" alt="Pitch Deck - Presentation Bundle" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ch6vup" class="product-title">Pitch Deck - Presentation Bundle</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Keynote  
+Google Slides</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Minimal animated pitch deck template with 108 slides, 1700+ icons, device mockups, customizable elements, and multiple color themes for professional presentations in PowerPoint, Keynote, and Google Slides.
+    </p>
+    <a href="https://blogtogive.com/ch6vup" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Pitch Deck Google Slides Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/6ipn7s">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/03/06/Pitch-Deck-Google-Slides-Template-Graphics-63389887-1-1-580x387.jpg" alt="Pitch Deck Google Slides Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/6ipn7s" class="product-title">Pitch Deck Google Slides Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">42</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Digistock is a versatile 42-slide presentation template for various purposes, featuring editable graphics, free web fonts, picture placeholders, and compatibility with Google Slides and PPTX.
+    </p>
+    <a href="https://blogtogive.com/6ipn7s" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Pitch Deck PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/5um040">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/01/20/Pitch-Deck-PowerPoint-Template-Graphics-88958947-1-1-580x387.jpg" alt="Pitch Deck PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/5um040" class="product-title">Pitch Deck PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional, modern presentation template with creative layouts, infographics, and icons, backed by free designer support.
+    </p>
+    <a href="https://blogtogive.com/5um040" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/pitch-deck"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Pitch Deck Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Education Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Edura – Creative Education Google Slides -->
+<div class="product-card">
+  <a href="https://blogtogive.com/p09b6w">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/06/16/Edura-Creative-Education-Google-Slides-Graphics-72223259-1-1-580x363.png" alt="Edura – Creative Education Google Slides" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/p09b6w" class="product-title">Edura – Creative Education Google Slides</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Edura is a versatile Google Slides template with 36 editable slides, suitable for various projects like portfolios, corporate, creative agencies, and startups, featuring easy drag-and-drop placeholders and free web fonts.
+    </p>
+    <a href="https://blogtogive.com/p09b6w" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Education Presentation - Swotting -->
+<div class="product-card">
+  <a href="https://blogtogive.com/fh48b9">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/03/10/Education-Presentation-Swotting-Graphics-26853572-1-1-580x387.jpg" alt="Education Presentation - Swotting" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/fh48b9" class="product-title">Education Presentation - Swotting</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint template with 36 customizable slides, handcrafted infographics, editable graphics, and placeholders suitable for any presentation type, including business, portfolio, or startup pitches.
+    </p>
+    <a href="https://blogtogive.com/fh48b9" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- School and Education Presentation Templa -->
+<div class="product-card">
+  <a href="https://blogtogive.com/37die6">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/03/School-and-Education-Presentation-Templa-Graphics-94799740-1-1-580x387.jpg" alt="School and Education Presentation Templa" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/37die6" class="product-title">School and Education Presentation Templa</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">55</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Google Slides  
+Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Professional educational presentation templates with vibrant colors, clear layout, and data visualization tools, ideal for schools, webinars, and conferences.
+    </p>
+    <a href="https://blogtogive.com/37die6" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Education PowerPoint Presentation Slides -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ee1cte">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/02/03/Education-PowerPoint-presentation-Slides-Graphics-90074851-1-1-580x377.jpg" alt="Education PowerPoint Presentation Slides" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ee1cte" class="product-title">Education PowerPoint Presentation Slides</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote  
+LibreOffice Impress</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Education PowerPoint template with well-organized layers, editable design, and available in Ai and Eps files; images not included.
+    </p>
+    <a href="https://blogtogive.com/ee1cte" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Education -->
+<div class="product-card">
+  <a href="https://blogtogive.com/z8zmiy">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/24/Presentation-Template-Education-Graphics-8913826-1-1-580x387.jpg" alt="Presentation Template - Education" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/z8zmiy" class="product-title">Presentation Template - Education</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint presentation template with 36 customizable slides, included infographics, resizable graphics, picture placeholders, and vector icons, suitable for various professional or personal purposes.
+    </p>
+    <a href="https://blogtogive.com/z8zmiy" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Education - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/r1y73i">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/03/04/Education-PowerPoint-Template-Graphics-92490427-1-1-580x387.png" alt="Education - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/r1y73i" class="product-title">Education - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Creative PowerPoint template with 15 editable slides, drag & drop images, customizable colors and text, suitable for business, portfolio, startup, and more. Includes main file in 16:9 ratio with free fonts.
+    </p>
+    <a href="https://blogtogive.com/r1y73i" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/training-education" target="_blank" class="template-button business-button"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Training Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Medical Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+
+
+<!-- Presentation Template - Medical -->
+<div class="product-card">
+  <a href="https://blogtogive.com/2i5cw6">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/18/Presentation-Template-Medical-Graphics-8764594-1-1-580x387.jpg" alt="Presentation Template - Medical" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/2i5cw6" class="product-title">Presentation Template - Medical</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Curepill Medical Presentation is a customizable PowerPoint template with 36 slides, editable infographics, resizable graphics, picture placeholders, and included vector icons, suitable for various professional and personal uses.
+    </p>
+    <a href="https://blogtogive.com/2i5cw6" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Medical -->
+<div class="product-card">
+  <a href="https://blogtogive.com/mb14j6">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/22/Presentation-Template-Medical-Graphics-8834014-1-1-580x387.jpg" alt="Presentation Template - Medical" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/mb14j6" class="product-title">Presentation Template - Medical</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Oxygen Medical Presentation is a customizable PowerPoint template with 36 slides, including infographics, illustrations, and editable graphics, designed for various professional and personal uses. Files include PPTX and vector icons; images are for preview only.
+    </p>
+    <a href="https://blogtogive.com/mb14j6" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- HealtKita - Medical PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ovu9j0">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/12/healtkita-medical-powerpoint-template-Graphics-9497455-1-1-580x386.jpg" alt="HealtKita - Medical PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ovu9j0" class="product-title">HealtKita - Medical PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      HealthKita is a versatile PowerPoint template with 45 editable slides, customizable graphics, fonts, colors, and over 2000 icons, designed for professional health-related presentations.
+    </p>
+    <a href="https://blogtogive.com/ovu9j0" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Pillnes - Medical Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/g3xfpl">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/05/Pillnes-Medical-Presentation-Template-Graphics-9233143-1-1-580x387.jpg" alt="Pillnes - Medical Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/g3xfpl" class="product-title">Pillnes - Medical Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint template with 36 customizable slides, handcrafted infographics, resizable graphics, and drag-and-drop picture placeholders, suitable for various presentation types including business, portfolios, startups, and personal use.
+    </p>
+    <a href="https://blogtogive.com/g3xfpl" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Medical -->
+<div class="product-card">
+  <a href="https://blogtogive.com/cvg86z">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/17/Presentation-Template-Medical-Graphics-8734106-1-1-580x387.jpg" alt="Presentation Template - Medical" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/cvg86z" class="product-title">Presentation Template - Medical</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Medique Medical Presentation is a customizable PowerPoint template with 36 slides, editable infographics, pixel-perfect illustrations, and placeholder images, suitable for business, portfolio, startup, or personal use.
+    </p>
+    <a href="https://blogtogive.com/cvg86z" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Physical Medical Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/mtxj0p">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/15/Physical-Medical-Presentation-Template-Graphics-8645181-1-1-580x387.jpg" alt="Physical Medical Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/mtxj0p" class="product-title">Physical Medical Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint presentation template with over 35 customizable slides, handcrafted infographics, resizable graphics, and drag-and-drop picture placeholders, suitable for various professional and personal uses.
+    </p>
+    <a href="https://blogtogive.com/mtxj0p" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/healthcare"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Medical Templates 🚀
+</a>
+</div>
+
+
+<h2 class="section-title">Automotive Template Collection</h2>
+<div class="products-grid">
+
+
+
+<!-- Bengkel PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/8jh6q7">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2020/03/02/Bengkel-PowerPoint-Template-Graphics-1-1-580x386.png" alt="Bengkel PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/8jh6q7" class="product-title">Bengkel PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">32</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      PowerPoint Template with 32 modern, editable slides featuring customizable graphics, picture placeholders, and a 16:9 aspect ratio, suitable for various industries and purposes.
+    </p>
+    <a href="https://blogtogive.com/8jh6q7" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Trainautom Automotive Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/97v9hh">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/10/21/Trainautom-Automotive-Presentation-Graphics-19087487-1-1-580x387.jpg" alt="Trainautom Automotive Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/97v9hh" class="product-title">Trainautom Automotive Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">20</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint template with 20 customizable slides, editable graphics, infographics, and drag-and-drop picture placeholders, suitable for corporate, creative, startup, or personal portfolios.
+    </p>
+    <a href="https://blogtogive.com/97v9hh" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Automotive Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3xuukk">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/07/04/Automotive-Keynote-Template-Graphics-101105194-1-1-580x387.jpg" alt="Automotive Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3xuukk" class="product-title">Automotive Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Automotive Keynote Template offers 35 customizable slides with drag-and-drop image placeholders, fully editable design, and device mockups, designed for professional presentations in 16:9 aspect ratio.
+    </p>
+    <a href="https://blogtogive.com/3xuukk" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Seatbelt -->
+<div class="product-card">
+  <a href="https://blogtogive.com/8wpncl">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/24/Presentation-Template-Seatbelt-Graphics-9914391-1-1-580x387.jpg" alt="Presentation Template - Seatbelt" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/8wpncl" class="product-title">Presentation Template - Seatbelt</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      This versatile PowerPoint template features 35+ customizable slides with editable graphics, infographics, and placeholders, suitable for corporate, portfolio, startup, and personal presentations.
+    </p>
+    <a href="https://blogtogive.com/8wpncl" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Fortuner - Automotive Google Slide -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3gvnu2">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2020/11/02/Fortuner-Automotive-Google-Slide-Graphics-6429860-1-1-580x387.jpg" alt="Fortuner - Automotive Google Slide" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3gvnu2" class="product-title">Fortuner - Automotive Google Slide</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Quil is a modern, fully editable presentation template with 30+ unique slides, customizable colors, and included infographics, charts, icons, and PNGs, ideal for creative, minimalist, and professional projects. Photos are not included.
+    </p>
+    <a href="https://blogtogive.com/3gvnu2" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Principle -->
+<div class="product-card">
+  <a href="https://blogtogive.com/nejn7v">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/24/Presentation-Template-Principle-Graphics-9913833-1-1-580x387.jpg" alt="Presentation Template - Principle" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/nejn7v" class="product-title">Presentation Template - Principle</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint presentation template with 35+ customizable slides, handcrafted infographics, resizable graphics, drag-and-drop image placeholders, and included vector icons, suitable for various professional and personal projects.
+    </p>
+    <a href="https://blogtogive.com/nejn7v" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/automotive"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Automotive Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Marketing Template Collection</h2>
+<div class="products-grid">
+<!-- Digital Marketing Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/uqszqn">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/02/15/Digital-Marketing-Template-Graphics-25256522-1-1-580x387.png" alt="Digital Marketing Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/uqszqn" class="product-title">Digital Marketing Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional digital marketing presentation template with lifetime updates, customizable in Canva, featuring modern design, infographics, icons, and ready-to-edit slides for various marketing strategies.
+    </p>
+    <a href="https://blogtogive.com/uqszqn" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Dashi Marketing Dashboard -->
+<div class="product-card">
+  <a href="https://blogtogive.com/iubf4n">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/05/20/Dashi-Marketing-Dashboard-Graphics-12250911-1-1-580x387.jpeg" alt="Dashi Marketing Dashboard" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/iubf4n" class="product-title">Dashi Marketing Dashboard</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">20</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A customizable PowerPoint marketing dashboard template with 20 slides, full editing options, animated elements, and various layouts to visualize campaign, social media, and customer insights effectively.
+    </p>
+    <a href="https://blogtogive.com/iubf4n" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Marketing Strategy Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/iyn8ia">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/08/31/Marketing-Strategy-Presentation-Graphics-16587181-1-1-580x387.jpg" alt="Marketing Strategy Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/iyn8ia" class="product-title">Marketing Strategy Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">10</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Green Lake Marketing Strategy Presentation Template with 10 editable slides, modern minimal design, easy customization, and support for PPT/PPTX files.
+    </p>
+    <a href="https://blogtogive.com/iyn8ia" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Creative Marketing Agency Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/s3keiz">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/24/Creative-Marketing-Agency-Presentation-Graphics-75297671-1-1-580x387.jpg" alt="Creative Marketing Agency Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/s3keiz" class="product-title">Creative Marketing Agency Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides, Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional, customizable Google Slides presentation template with 36 slides, over 20 color themes, 4000+ icons, editable graphics, and easy drag-and-drop image replacement.
+    </p>
+    <a href="https://blogtogive.com/s3keiz" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Marketing - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/oj2c9h">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/13/marketing-powerpoint-template-Graphics-9544928-1-1-580x387.jpg" alt="Marketing - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/oj2c9h" class="product-title">Marketing - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">70</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, fully editable PowerPoint template with creative slides, customizable colors, images, and elements, in 16:9 ratio, includes free fonts, ready to use.
+    </p>
+    <a href="https://blogtogive.com/oj2c9h" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Marketing Plan Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/99su2n">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/11/26/Marketing-Plan-Keynote-Template-Graphics-25908272-580x387.jpg" alt="Marketing Plan Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/99su2n" class="product-title">Marketing Plan Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Keynote  
+PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, clean, and customizable Keynote presentation template with 39 slides, over 2200 icons, 100+ color themes, and easy drag-and-drop image placeholders, suitable for professional marketing plans.
+    </p>
+    <a href="https://blogtogive.com/99su2n" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/marketing"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Marketing Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Real Estate Template Collection</h2>
+<div class="products-grid">
+<!-- Real Estate & Interior Design Powerpoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/l0idiy">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/01/14/Real-Estate-Interior-Design-Powerpoint-Graphics-113831360-1-1-580x387.jpg" alt="Real Estate & Interior Design Powerpoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/l0idiy" class="product-title">Real Estate & Interior Design Powerpoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">40</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Luxeon is a modern, minimalist PowerPoint template for real estate, interior design, and architecture projects, featuring 40 editable slides, drag-and-drop images, and free fonts.
+    </p>
+    <a href="https://blogtogive.com/l0idiy" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Real Estate Brand Identity PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/0mbd5w">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/02/12/Real-Estate-Brand-Identity-PowerPoint-Graphics-115817077-1-1-580x387.jpg" alt="Real Estate Brand Identity PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/0mbd5w" class="product-title">Real Estate Brand Identity PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Professional real estate brand guideline presentation with modular layout, bold typography, sleek visuals, architectural textures, and high-quality property images, ideal for agencies, developers, and branding experts.
+    </p>
+    <a href="https://blogtogive.com/0mbd5w" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Real Estate - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/6nc08j">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/08/01/Real-Estate-PowerPoint-Template-Graphics-75915208-1-1-580x387.png" alt="Real Estate - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/6nc08j" class="product-title">Real Estate - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A customizable PowerPoint template with 15 slides designed for real estate and various business purposes, featuring drag-and-drop images, editable colors, text, and shapes, in a 16:9 ratio.
+    </p>
+    <a href="https://blogtogive.com/6nc08j" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+
+<!-- Real Estate PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/hg6uhc">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/07/Real-Estate-PowerPoint-Template-Graphics-73928362-1-1-580x387.jpg" alt="Real Estate PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/hg6uhc" class="product-title">Real Estate PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, 50-slide PowerPoint template for real estate presentations featuring editable designs, vector icons, infographics, charts, and a professional look suitable for business proposals.
+    </p>
+    <a href="https://blogtogive.com/hg6uhc" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Reastate - Real Estate Googleslide -->
+<div class="product-card">
+  <a href="https://blogtogive.com/vztgxk">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2020/05/23/Reastate-Real-Estate-Googleslide-Graphics-4184376-1-1-580x435.jpg" alt="Reastate - Real Estate Googleslide" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/vztgxk" class="product-title">Reastate - Real Estate Googleslide</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">71</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile 71-slide Google Slides and PPTX template for real estate, creative agencies, portfolios, startups, and corporate presentations, featuring editable graphics, drag-and-drop placeholders, and free web fonts.
+    </p>
+    <a href="https://blogtogive.com/vztgxk" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Green Lagoon - Real Estate Google Slide -->
+<div class="product-card">
+  <a href="https://blogtogive.com/6pxc0t">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/08/04/Green-Lagoon-Real-Estate-Google-Slide-Graphics-35504265-1-1-580x387.png" alt="Green Lagoon - Real Estate Google Slide" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/6pxc0t" class="product-title">Green Lagoon - Real Estate Google Slide</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Green Lagoon – Real Estate Google Slides template with 36 editable slides, customizable graphics, drag-and-drop image placeholders, and compatible with Google Slides and PowerPoint.
+    </p>
+    <a href="https://blogtogive.com/6pxc0t" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/real-estate"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Real Estate Templates 🚀
+</a>
+</div>
+
+
+<h2 class="section-title">Architecture Template Collection</h2>
+<div class="products-grid">
+<!-- Quil - Architecture Powerpoint Template -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/quil-architecture-powerpoint-template/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2020/11/02/Quil-Architecture-Powerpoint-Template-Graphics-6418795-1-1-580x387.jpg" alt="Quil - Architecture Powerpoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/quil-architecture-powerpoint-template/ref/11538951/?campaign=Presentation_architecture" class="product-title">Quil - Architecture Powerpoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Quil is a modern, fully editable presentation template with 30+ custom slides, designed for creativity, photography, minimalism, and professionalism, featuring infographics, charts, icons, and easy color customization.
+    </p>
+    <a href="https://www.creativefabrica.com/product/quil-architecture-powerpoint-template/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Architecture -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/presentation-template-architecture-4/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/18/Presentation-Template-Architecture-Graphics-8757752-1-1-580x387.jpg" alt="Presentation Template - Architecture" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-4/ref/11538951/?campaign=Presentation_architecture" class="product-title">Presentation Template - Architecture</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Deluxe Architecture Presentation is a versatile PowerPoint template with 35+ customizable slides, handcrafted infographics, resizable graphics, and drag-and-drop picture placeholders, suitable for creative agencies, portfolios, startups, and more.
+    </p>
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-4/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Architecture -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/presentation-template-architecture-2/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/16/Presentation-Template-Architecture-Graphics-8686610-1-1-580x387.jpg" alt="Presentation Template - Architecture" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-2/ref/11538951/?campaign=Presentation_architecture" class="product-title">Presentation Template - Architecture</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Ladder Architecture Presentation template with 36 customizable slides, vector icons, handcrafted infographics, and editable graphics, suitable for creative, corporate, portfolio, and personal use.
+    </p>
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-2/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Architecture -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/presentation-template-architecture/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/16/Presentation-Template-Architecture-Graphics-8686593-1-1-580x387.jpg" alt="Presentation Template - Architecture" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture/ref/11538951/?campaign=Presentation_architecture" class="product-title">Presentation Template - Architecture</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint presentation template with 36 customizable, pixel-perfect slides, handcrafted infographics, editable graphics, and drag-and-drop picture placeholders, suitable for creative, corporate, portfolio, and personal use.
+    </p>
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template -Architecture -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/presentation-template-architecture-3/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/17/Presentation-Template-Architecture-Graphics-8717512-1-1-580x387.jpg" alt="Presentation Template -Architecture" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-3/ref/11538951/?campaign=Presentation_architecture" class="product-title">Presentation Template -Architecture</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint presentation template with 35+ customizable slides, handcrafted infographics, and resizable vector graphics, suitable for various purposes like business, portfolio, or startup pitches.
+    </p>
+    <a href="https://www.creativefabrica.com/product/presentation-template-architecture-3/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Minimalist Architecture Google Slides -->
+<div class="product-card">
+  <a href="https://www.creativefabrica.com/product/minimalist-architecture-google-slides/ref/11538951/?campaign=Presentation_architecture">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/12/23/Minimalist-Architecture-Google-Slides-Graphics-86907993-1-1-580x387.jpg" alt="Minimalist Architecture Google Slides" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://www.creativefabrica.com/product/minimalist-architecture-google-slides/ref/11538951/?campaign=Presentation_architecture" class="product-title">Minimalist Architecture Google Slides</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">25</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Minimalist Architecture & Interior Design Google Slides Template with 25 editable, resizable slides, free fonts, and a modern 16:9 layout, suitable for architecture and design businesses, startups, and presentations.
+    </p>
+    <a href="https://www.creativefabrica.com/product/minimalist-architecture-google-slides/ref/11538951/?campaign=Presentation_architecture" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+</div>
+ <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/architecture"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Architecture Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Fitness Template Collection</h2>
+<div class="products-grid">
+<!-- Gym Barbells - Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/y7tjhy">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/01/10/Gym-Barbells-Keynote-Template-Graphics-88213400-1-1-580x387.png" alt="Gym Barbells - Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/y7tjhy" class="product-title">Gym Barbells - Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Apple Keynote  
+Google Slides</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile and easy-to-edit PowerPoint template with 15 slides, customizable colors, images, and elements, suitable for various purposes like business, portfolio, and startup presentations. Includes a key file and uses free fonts.
+    </p>
+    <a href="https://blogtogive.com/y7tjhy" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- NeoFit-Fitness PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/y4w26e">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/12/12/NeoFitFitness-PowerPoint-Template-Graphics-86218777-1-1-580x363.jpg" alt="NeoFit-Fitness PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/y4w26e" class="product-title">NeoFit-Fitness PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      NeoFit is a customizable PowerPoint template with 36 editable slides, designed to create engaging fitness presentations for trainers and wellness professionals. It features resizable graphics, free web fonts, picture placeholders, and is easy to edit.
+    </p>
+    <a href="https://blogtogive.com/y4w26e" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Gym Sports - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/fdktxc">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/01/10/Gym-Sports-PowerPoint-Template-Graphics-88213564-1-1-580x387.png" alt="Gym Sports - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/fdktxc" class="product-title">Gym Sports - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      PowerPoint template for gym and sports, with 15 editable slides, drag & drop image feature, customizable colors and elements, and 16:9 ratio, suitable for various presentations.
+    </p>
+    <a href="https://blogtogive.com/fdktxc" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Max-GYM Presentation PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/l82weh">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/12/01/MaxGYM-Presentation-PowerPoint-Template-Graphics-85522476-7-580x438.png" alt="Max-GYM Presentation PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/l82weh" class="product-title">Max-GYM Presentation PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Luxurious, elegant, and modern gym presentation template with over 30 unique, easy-to-use PowerPoint designs featuring free fonts.
+    </p>
+    <a href="https://blogtogive.com/l82weh" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Veico Gym and Workout PowerPoint Templat -->
+<div class="product-card">
+  <a href="https://blogtogive.com/7gqfex">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/11/03/Veico-Gym-and-Workout-PowerPoint-Templat-Graphics-83158782-1-1-580x387.jpg" alt="Veico Gym and Workout PowerPoint Templat" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/7gqfex" class="product-title">Veico Gym and Workout PowerPoint Templat</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">26</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A customizable PowerPoint template with 26 slides for fitness trainers and gym owners to showcase workouts, nutrition, progress, and motivation, featuring editable graphics, charts, and motivational imagery.
+    </p>
+    <a href="https://blogtogive.com/7gqfex" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Sports Gym - Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/8rncaj">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/08/11/Sports-Gym-Keynote-Template-Graphics-76683648-1-1-580x387.png" alt="Sports Gym - Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/8rncaj" class="product-title">Sports Gym - Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      This editable Sports Gym Keynote template includes 15 slides, drag & drop image placeholders, customizable colors and text, and is suitable for various professional and creative purposes in a 16:9 format. Main file with fonts included; images not included.
+    </p>
+    <a href="https://blogtogive.com/8rncaj" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/fitness"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Fitness Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Fashion & Style Template Collection</h2>
+<div class="products-grid">
+<!-- Fedora Fashion - Modern Powerpoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/haqv11">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/24/Fedora-Fashion-Modern-Powerpoint-Graphics-9937218-1-1-580x387.jpg" alt="Fedora Fashion - Modern Powerpoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/haqv11" class="product-title">Fedora Fashion - Modern Powerpoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Fedora Fashion Style is a modern, versatile presentation template featuring customizable slides, stylish design, and media placeholders suitable for various professional and creative uses.
+    </p>
+    <a href="https://blogtogive.com/haqv11" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Fashion Beauty - Google Slides Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/9x719f">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/05/02/Fashion-Beauty-Google-Slides-Template-Graphics-96756585-1-1-580x387.png" alt="Fashion Beauty - Google Slides Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/9x719f" class="product-title">Fashion Beauty - Google Slides Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile Google Slides template featuring 15 editable slides, drag-and-drop image placeholders, customizable colors, and unique designs, suitable for creative agencies, portfolios, startups, and more.
+    </p>
+    <a href="https://blogtogive.com/9x719f" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Maon - Fashion Google Slides Template Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/y9x8lj">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2019/02/Maon-Fashion-Google-Slides-Template-Presentation-by-pixasquare-580x387.jpg" alt="Maon - Fashion Google Slides Template Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/y9x8lj" class="product-title">Maon - Fashion Google Slides Template Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Modern and minimal Google Slides template featuring editable vector icons, customizable colors, and versatile layouts for presentations, portfolios, magazines, and more. Fully editable in Google Slides.
+    </p>
+    <a href="https://blogtogive.com/y9x8lj" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Kora - Fashion PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/a4e7o2">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2019/10/29/kora-preview-ppt-1-580x387.jpg" alt="Kora - Fashion PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/a4e7o2" class="product-title">Kora - Fashion PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Kora is a modern and elegant PowerPoint template with 30 customizable slides, suitable for fashion, modeling, beauty, and portfolio presentations; includes editable graphics, free fonts, and drag-and-drop image placeholders.
+    </p>
+    <a href="https://blogtogive.com/a4e7o2" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Fashion - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/7ue51h">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/12/fashion-powerpoint-template-Graphics-9520602-1-1-580x387.jpg" alt="Fashion - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/7ue51h" class="product-title">Fashion - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Modern, editable PowerPoint template with unique slides, drag-and-drop images, customizable colors, and included free fonts; 16:9 ratio, PPTX format, images not included.
+    </p>
+    <a href="https://blogtogive.com/7ue51h" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Fashion Kids - Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/kdwaxz">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/02/27/Fashion-Kids-Keynote-Template-Graphics-91993362-1-1-580x387.png" alt="Fashion Kids - Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/kdwaxz" class="product-title">Fashion Kids - Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A fully editable 15-slide PowerPoint template for fashion and creative projects, featuring drag-and-drop images, customizable colors and elements, and a 16:9 aspect ratio.
+    </p>
+    <a href="https://blogtogive.com/kdwaxz" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/fashion-style"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Fashion & Style Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Travel & Tourism Template Collection</h2>
+<div class="products-grid">
+<!-- Geometric Travel Planner Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3sd4xw">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/11/22/Geometric-travel-planner-presentation-Graphics-47802851-1-1-580x387.png" alt="Geometric Travel Planner Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3sd4xw" class="product-title">Geometric Travel Planner Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A customizable geometric travel planning PowerPoint template with 15 editable slides, suitable for various trips, featuring easy editing, bright colors, and support for Google Fonts and PowerPoint in 16:9 format.
+    </p>
+    <a href="https://blogtogive.com/3sd4xw" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Travel Proposal PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/tiy3qn">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/02/22/Travel-Proposal-PowerPoint-Template-Graphics-91629613-1-1-580x387.jpg" alt="Travel Proposal PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/tiy3qn" class="product-title">Travel Proposal PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">75</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A Travel Proposal template helps travel agencies create detailed itineraries, booking, accommodation, transportation, and expense details for clients, ready to customize with your information.
+    </p>
+    <a href="https://blogtogive.com/tiy3qn" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Travel Advisor PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/88yyug">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/25/Travel-Advisor-PowerPoint-Template-Graphics-75374201-1-1-580x387.jpg" alt="Travel Advisor PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/88yyug" class="product-title">Travel Advisor PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Travel Advisor PowerPoint Template offers 35 modern, fully editable slides with responsive design, vector icons, customizable features, and bonus 1000+ vector icons, ideal for professional business presentations.
+    </p>
+    <a href="https://blogtogive.com/88yyug" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Destino - Travel PowerPoint Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ezy1we">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/03/18/Destino-Travel-PowerPoint-Presentation-Graphics-27419883-1-1-580x387.jpeg" alt="Destino - Travel PowerPoint Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ezy1we" class="product-title">Destino - Travel PowerPoint Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint
+Google Slides
+Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Destino is a clean and creative presentation template with 35+ customizable slides, editable vectors, and easy image placement, suitable for any business or travel agency.
+    </p>
+    <a href="https://blogtogive.com/ezy1we" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Travel Pinterest Templates Social Media -->
+<div class="product-card">
+  <a href="https://blogtogive.com/4osshu">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/03/05/Travel-Pinterest-Templates-Social-Media-Graphics-26470363-1-1-580x387.png" alt="Travel Pinterest Templates Social Media" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/4osshu" class="product-title">Travel Pinterest Templates Social Media</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">55</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Pinterest</span>
+      </div>
+    </div>
+    <p class="product-description">
+      50 travel-themed Pinterest templates for your social media, editable in Canva, with 1000 x 1500 px size, available for free download in PNG, JPG, or ZIP formats.
+    </p>
+    <a href="https://blogtogive.com/4osshu" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Traviejois - Travel PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/ih0xdc">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/12/23/Traviejois-Travel-PowerPoint-Graphics-22177696-1-1-580x387.jpg" alt="Traviejois - Travel PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/ih0xdc" class="product-title">Traviejois - Travel PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Travel PowerPoint Template with 30 editable slides, free web fonts, drag-and-drop picture placeholders, and comes with PPTX files ready for customization.
+    </p>
+    <a href="https://blogtogive.com/ih0xdc" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+</div> 
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/industry-specific-templates/travel-tourism"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore All Travel Templates 🚀
+</a>
+</div>
+
+
+
+<h2 class="section-title">Minimalist Template Collection</h2>
+
+<!-- Products Grid -->
+
+<div class="products-grid">
+
+<!-- Minimalist Brand Guidelines Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/90v52z">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/08/08/Minimalist-Brand-Guidelines-Presentation-Graphics-15635844-1-1-580x387.jpg" alt="Minimalist Brand Guidelines Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/90v52z" class="product-title">Minimalist Brand Guidelines Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">10</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Glorive is a minimalist brand guidelines presentation template with 10 customizable slides, designed for natural and simple brand identities, editable in PPT or PPTX with support for Google Fonts and easy-to-use features.
+    </p>
+    <a href="https://blogtogive.com/90v52z" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Minimalist Brand Guidelines Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/wgtt18">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/08/03/Minimalist-Brand-Guidelines-Presentation-Graphics-35404817-1-1-580x387.jpg" alt="Minimalist Brand Guidelines Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/wgtt18" class="product-title">Minimalist Brand Guidelines Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A minimalist brand guideline template in white and cream tones, designed for easy, organized branding, with 15 Canva-designed Instagram templates, ideal for fashion and beauty brands, and supported by responsive customer service.
+    </p>
+    <a href="https://blogtogive.com/wgtt18" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Neoji - Minimalist Brand Strategy -->
+<div class="product-card">
+  <a href="https://blogtogive.com/rxviqf">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/07/16/Neoji-Minimalist-Brand-Strategy-Graphics-14806078-1-1-580x387.png" alt="Neoji - Minimalist Brand Strategy" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/rxviqf" class="product-title">Neoji - Minimalist Brand Strategy</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Neoji is a minimalist presentation template featuring a bold black and soft pastel color scheme, with 30 customizable slides suitable for business or brand strategy presentations, editable in PowerPoint with easy-to-use features.
+    </p>
+    <a href="https://blogtogive.com/rxviqf" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Minimalist Brand Guidelines -->
+<div class="product-card">
+  <a href="https://blogtogive.com/jwvb8c">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/05/16/Minimalist-Brand-Guidelines-Graphics-69776042-7-580x371.png" alt="Minimalist Brand Guidelines" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/jwvb8c" class="product-title">Minimalist Brand Guidelines</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">12</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Adobe Illustrator</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A 12-page, editable Adobe Illustrator brand guideline template designed for easy customization of logos, colors, text, and visuals, ideal for designers and businesses seeking a professional brand presentation.
+    </p>
+    <a href="https://blogtogive.com/jwvb8c" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Minimalist - Google Slides Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/25gnl4">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/09/14/Minimalist-Google-Slides-Template-Graphics-17283383-1-1-580x387.jpg" alt="Minimalist - Google Slides Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/25gnl4" class="product-title">Minimalist - Google Slides Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">25</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Minimalist Google Slides template with 25 customizable slides, drag & drop image feature, easy color and element editing, in a 16:9 format, includes free fonts.
+    </p>
+    <a href="https://blogtogive.com/25gnl4" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Yellow Minimalist Modern Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/o08r1b">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/10/Yellow-Minimalist-Modern-Presentation-Graphics-74157295-1-1-580x387.jpg" alt="Yellow Minimalist Modern Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/o08r1b" class="product-title">Yellow Minimalist Modern Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">25</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Google Slides  
+Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Multi-purpose business and portfolio presentation with 25 editable slides in 16:9 ratio, fully customizable in PowerPoint and Google Slides, featuring Google Fonts and included graphics.
+    </p>
+    <a href="https://blogtogive.com/o08r1b" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/style-based-templates/minimalist"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore Minimalist Presentation Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Modern Template Collection</h2>
+<div class="products-grid">
+
+<!-- Modern Webinar Slide Templates -->
+<div class="product-card">
+  <a href="https://blogtogive.com/4nf7zh">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/07/17/Modern-Webinar-Slide-Templates-Graphics-102142587-6-580x387.jpg" alt="Modern Webinar Slide Templates" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/4nf7zh" class="product-title">Modern Webinar Slide Templates</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">25</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Elegant and customizable Canva webinar templates with over 25 slides, designed for quick, professional, and versatile presentations that enhance credibility and save time.
+    </p>
+    <a href="https://blogtogive.com/4nf7zh" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Modern Interior Design Mood Board -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3pl96c">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2025/06/11/Modern-Interior-Design-Mood-Board-Graphics-123918346-1-1-580x387.png" alt="Modern Interior Design Mood Board" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3pl96c" class="product-title">Modern Interior Design Mood Board</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">40</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Canva</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Editable Interior Design Mood Board Canva Template with customizable layouts for color schemes, furniture, and decor ideas, includes 2 Inspiration Boards, 6 Themes, 9 Palettes, and more; easy to edit in Canva with drag & drop, suitable for various interior styles.
+    </p>
+    <a href="https://blogtogive.com/3pl96c" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Fedora Fashion - Modern Powerpoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/12yrxz">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/03/24/Fedora-Fashion-Modern-Powerpoint-Graphics-9937218-1-1-580x387.jpg" alt="Fedora Fashion - Modern Powerpoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/12yrxz" class="product-title">Fedora Fashion - Modern Powerpoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, customizable, and professionally designed presentation template featuring stylish layouts, editable elements, and media placeholders suitable for various uses such as portfolios and official presentations.
+    </p>
+    <a href="https://blogtogive.com/12yrxz" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Modern Black Powerpoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/130ol7">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/07/22/Modern-Black-Powerpoint-Template-Graphics-102362590-1-1-580x386.jpg" alt="Modern Black Powerpoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/130ol7" class="product-title">Modern Black Powerpoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">30</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint  
+Google Slides  
+Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Sky Creation presentation templates offer modern, futuristic designs with unique layouts for personal use. For questions, send a message.
+    </p>
+    <a href="https://blogtogive.com/130ol7" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Modern Soft KPI Dashboard PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/r9uw7f">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/05/27/Modern-Soft-KPI-Dashboard-PowerPoint-Graphics-98462936-1-1-580x387.jpg" alt="Modern Soft KPI Dashboard PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/r9uw7f" class="product-title">Modern Soft KPI Dashboard PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">21</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Modern Soft KPI Dashboard PowerPoint Template with 21 editable slides, drag-and-drop placeholders, and professional graphics for impactful business and education presentations.
+    </p>
+    <a href="https://blogtogive.com/r9uw7f" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Modern Elegant Corporate Business Presen -->
+<div class="product-card">
+  <a href="https://blogtogive.com/3tkyyd">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/21/Modern-Elegant-Corporate-Business-Presen-Graphics-95911177-4-580x438.jpg" alt="Modern Elegant Corporate Business Presen" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/3tkyyd" class="product-title">Modern Elegant Corporate Business Presen</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">45</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A modern, elegant PowerPoint template with 30+ customizable designs, featuring clean layout, easy-to-read typography, and a sophisticated color palette for professional business presentations.
+    </p>
+    <a href="https://blogtogive.com/3tkyyd" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/style-based-templates/modern"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore Modern Presentation Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Creative Template Collection</h2>
+<div class="products-grid">
+
+<!-- Bristol Creative Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/d4rpdn">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/10/Bristol-Creative-Presentation-Template-Graphics-8506097-1-1-580x387.jpg" alt="Bristol Creative Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/d4rpdn" class="product-title">Bristol Creative Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint template with 36 customizable slides, including editable infographics, pixel-perfect illustrations, and drag-and-drop image placeholders, suitable for creative agencies, portfolios, startups, and more.
+    </p>
+    <a href="https://blogtogive.com/d4rpdn" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Creative -->
+<div class="product-card">
+  <a href="https://blogtogive.com/x5hw0f">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/18/Presentation-Template-Creative-Graphics-8761511-1-1-580x387.jpg" alt="Presentation Template - Creative" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/x5hw0f" class="product-title">Presentation Template - Creative</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Versatile PowerPoint template with 36 customizable slides, editable infographics, resizable illustrations, and drag-and-drop picture placeholders for various professional and personal presentations.
+    </p>
+    <a href="https://blogtogive.com/x5hw0f" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Carson Creative Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/y4ceji">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/11/Carson-Creative-Presentation-Template-Graphics-8546717-1-1-580x387.jpg" alt="Carson Creative Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/y4ceji" class="product-title">Carson Creative Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">36</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Carson Creative Presentation Template with 36 customizable slides, infographic elements, editable graphics, picture placeholders, and included PowerPoint files for various professional and personal uses.
+    </p>
+    <a href="https://blogtogive.com/y4ceji" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Chandler Creative Presentation Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/vstl1p">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/11/Chandler-Creative-Presentation-Template-Graphics-8541421-1-1-580x387.jpg" alt="Chandler Creative Presentation Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/vstl1p" class="product-title">Chandler Creative Presentation Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Chandler Creative Presentation template includes 36 customizable slides with editable infographics, pixel-perfect illustrations, and drag-and-drop image placeholders, suitable for various business and personal portfolio needs.
+    </p>
+    <a href="https://blogtogive.com/vstl1p" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Creative -->
+<div class="product-card">
+  <a href="https://blogtogive.com/shw7gr">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/24/Presentation-Template-Creative-Graphics-8913913-1-1-580x387.jpg" alt="Presentation Template - Creative" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/shw7gr" class="product-title">Presentation Template - Creative</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A versatile PowerPoint template with 36 customizable slides, handcrafted infographics, resizable graphics, and drag-and-drop picture placeholders for creative agency, portfolio, corporate, startup, or personal use.
+    </p>
+    <a href="https://blogtogive.com/shw7gr" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Presentation Template - Creative.co -->
+<div class="product-card">
+  <a href="https://blogtogive.com/7dic43">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/02/23/Presentation-Template-Creativeco-Graphics-8872140-1-1-580x387.jpg" alt="Presentation Template - Creative.co" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/7dic43" class="product-title">Presentation Template - Creative.co</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">35</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Creative Presentation Template with 35+ customizable slides, infographics, and resizable vector icons; suitable for agencies, portfolios, startups, and corporate use.
+    </p>
+    <a href="https://blogtogive.com/7dic43" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/style-based-templates/creative"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore Creative Presentation Templates 🚀
+</a>
+</div>
+
+<h2 class="section-title">Professional Template Collection</h2>
+<div class="products-grid">
+
+<!-- Professional - PowerPoint Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/x0ymkk">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/09/22/Professional-PowerPoint-Template-Graphics-17663907-1-1-580x387.jpg" alt="Professional - PowerPoint Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/x0ymkk" class="product-title">Professional - PowerPoint Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">25</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional PowerPoint template with 25 modern, editable slides, drag-and-drop image placeholders, customizable colors, text, and shapes, all in a 16:9 ratio.
+    </p>
+    <a href="https://blogtogive.com/x0ymkk" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Professional Furniture Collection -->
+<div class="product-card">
+  <a href="https://blogtogive.com/dp4p3m">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/07/Professional-Furniture-Collection-Graphics-73931099-1-1-580x387.jpg" alt="Professional Furniture Collection" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/dp4p3m" class="product-title">Professional Furniture Collection</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional PowerPoint template with 50 modern, editable slides, including icons, infographics, charts, and various layouts, designed for business and proposal presentations. Fully responsive and easy to customize.
+    </p>
+    <a href="https://blogtogive.com/dp4p3m" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Professional Montessori Class PowerPoint -->
+<div class="product-card">
+  <a href="https://blogtogive.com/qpxa4v">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/07/Professional-Montessori-Class-PowerPoint-Graphics-73931254-1-1-580x387.jpg" alt="Professional Montessori Class PowerPoint" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/qpxa4v" class="product-title">Professional Montessori Class PowerPoint</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">50</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Professional Montessori Class PowerPoint Template featuring 50 fully editable, responsive slides with clean backgrounds, vector icons, and all essential presentation elements, including infographics, charts, and team layouts, suitable for business and professional proposals.
+    </p>
+    <a href="https://blogtogive.com/qpxa4v" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Professional Infographic Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/8bocll">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/02/Professional-Infographic-Presentation-Graphics-73547594-1-1-580x387.png" alt="Professional Infographic Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/8bocll" class="product-title">Professional Infographic Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">12</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      Ackley Professional Infographic Presentation offers 12 customizable, minimalist slides in PPT and PPTX formats, designed for professional business reports and presentations, with editable text, images, and colors.
+    </p>
+    <a href="https://blogtogive.com/8bocll" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Oscar Professional Business Presentation -->
+<div class="product-card">
+  <a href="https://blogtogive.com/w5272w">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2022/10/17/Oscar-professional-business-presentation-Graphics-41931827-1-1-580x387.png" alt="Oscar Professional Business Presentation" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/w5272w" class="product-title">Oscar Professional Business Presentation</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional business presentation template with a clean, eye-catching magenta design, featuring 15 editable slides in PPT and PPTX formats, suitable for company profiles, proposals, and pitches, easily customizable with PowerPoint.
+    </p>
+    <a href="https://blogtogive.com/w5272w" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+
+
+<!-- Professional Business - Keynote Template -->
+<div class="product-card">
+  <a href="https://blogtogive.com/pnjvg8">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2021/11/28/Professional-Business-Keynote-Template-Graphics-20883767-1-1-580x387.jpg" alt="Professional Business - Keynote Template" class="product-image">
+  </a>
+  <div class="product-content">
+    <a href="https://blogtogive.com/pnjvg8" class="product-title">Professional Business - Keynote Template</a>
+    <div class="product-specs">
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Slides:</span>
+        <span class="spec-value">15</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-bullet">•</span>
+        <span class="spec-label">Formats:</span>
+        <span class="spec-value">Microsoft PowerPoint  
+Google Slides  
+Apple Keynote  
+LibreOffice Impress</span>
+      </div>
+    </div>
+    <p class="product-description">
+      A professional 16:9 keynote template with 15 modern, customizable slides, drag & drop image feature, and editable colors, texts, and shapes.
+    </p>
+    <a href="https://blogtogive.com/pnjvg8" class="download-btn">⬇️ Download Now ⬇️</a>
+  </div>
+</div>
+</div> <!-- Кнопка Explore All Templates -->
+<div style="text-align: center; margin: 60px 0; clear: both;">
+<a
+href="https://sites.google.com/view/marketdecklab/style-based-templates/professional"
+class="download-all-btn"
+style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+padding: 20px 40px;
+border-radius: 50px;
+font-weight: 700;
+font-size: 1.3rem;
+display: inline-block;
+transition: all 0.3s ease;
+text-align: center;
+box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+text-transform: uppercase;
+letter-spacing: 1px;">
+🚀 Explore Professional Presentation Templates 🚀
+</a>
+</div>
+<!-- SEO блок -->
+<div class="seo-section">
+
+<h2>
+Professional Presentation Templates by Style, Purpose, and Industry
+</h2>
+
+<p class="intro-text">
+Create powerful and polished presentations with our vast collection of
+<strong>presentation templates</strong>. Whether you need
+<strong>modern PowerPoint designs</strong>, <strong>editable slide
+templates</strong>, or a <strong>free presentation
+template</strong> for a specific business case — you'll find
+exactly what you need.
+</p>
+
+<!-- Style-Based Templates -->
+<a href="https://sites.google.com/view/marketdecklab/style-based-templates" target="_blank" class="section-link">
+<h3 class="animated-title">🎨 Style-Based Templates</h3>
+</a>
+
+<div class="template-grid">
+
+<a href="https://sites.google.com/view/marketdecklab/style-based-templates/minimalist" target="_blank" class="template-button style-button">
+Minimalist
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/style-based-templates/modern" target="_blank" class="template-button style-button">
+Modern
+</a>
+
+
+<a href="https://sites.google.com/view/marketdecklab/style-based-templates/creative" target="_blank" class="template-button style-button">
+Creative
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/style-based-templates/professional" target="_blank" class="template-button style-button">
+Professional
+</a>
+
+</div>
+
+<!-- Business & Corporate Templates -->
+<a href="https://sites.google.com/view/marketdecklab/business-corporate-templates" target="_blank" class="section-link">
+<h3 class="animated-title">💼 Business & Corporate Templates</h3>
+</a>
+
+<div class="template-grid">
+
+<a href="https://sites.google.com/view/marketdecklab/brand-guidelines" target="_blank" class="template-button business-button">
+Brand Guidelines
+</a>
+
+
+<a href="https://sites.google.com/view/marketdecklab/reports" target="_blank" class="template-button business-button">
+Reports
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/pitch-deck" target="_blank" class="template-button business-button">
+Pitch Decks
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/training-education" target="_blank" class="template-button business-button">
+Training & Education
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/corporate-strategy" target="_blank" class="template-button business-button">
+Corporate Strategy
+</a>
+
+</div>
+
+<!-- Industry-Specific Templates -->
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates" target="_blank" class="section-link">
+<h3 class="animated-title">🏢 Industry-Specific Templates</h3>
+</a>
+
+<div class="template-grid">
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/healthcare" target="_blank" class="template-button industry-button">
+Healthcare
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/marketing" target="_blank" class="template-button industry-button">
+Marketing
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/real-estate" target="_blank" class="template-button industry-button">
+Real Estate
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/automotive" target="_blank" class="template-button industry-button">
+Automotive
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/travel-tourism" target="_blank" class="template-button industry-button">
+Travel & Tourism
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/fashion-style" target="_blank" class="template-button industry-button">
+Fashion & Style
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/architecture" target="_blank" class="template-button industry-button">
+Architecture
+</a>
+
+<a href="https://sites.google.com/view/marketdecklab/industry-specific-templates/fitness" target="_blank" class="template-button industry-button">
+Fitness
+</a>
+
+</div>
+
+
+<!-- Designed for Results -->
+<h3>🎯 Designed for Results</h3>
+
+<p class="results-text">
+Explore our extensive library of <strong>PowerPoint templates</strong>, <strong>Google Slides templates</strong>, and <strong>editable presentation layouts</strong> that work across all major platforms. Whether you're launching a new product or training a team, we provide the visuals that help your ideas stick.
+</p>
+
+<p class="search-text">
+🔍 Search by <strong>style</strong>, <strong>purpose</strong>, or <strong>industry</strong> to find the perfect template — free or premium.
+</p>
+
+</div>
+
+<style>
+.seo-section {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 50px 40px;
+    margin: 60px 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.seo-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: white;
+}
+
+.intro-text {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+.section-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.animated-title {
+    font-size: 1.6rem;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.animated-title::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.4s ease;
+}
+
+.animated-title:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.animated-title:hover::before {
+    left: 100%;
+}
+
+.seo-section h3 {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+}
+
+.template-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.template-button {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 500;
+    text-align: center;
+    transition: all 0.3s ease;
+    display: block;
+    font-size: 0.95rem;
+}
+
+.style-button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.style-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.business-button {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+}
+
+.business-button:hover {
+    transform: translateY(-2px);
+}
+
+.industry-button {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.industry-button:hover {
+    transform: translateY(-2px);
+}
+
+.marketing-text {
+    text-align: center;
+    font-size: 1rem;
+    margin: 30px 0 20px 0;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+.results-text {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+.search-text {
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 30px;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+</style>
+
+
